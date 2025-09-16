@@ -1,0 +1,87 @@
+body {
+  font-family: 'Sono', sans-serif;
+  background-color: #f0f0f0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  margin: 0;
+}
+
+.pricing-container {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  text-align: center;
+}
+
+.pricing-plan {
+  background-color: #ffffff;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  width: 280px;
+}
+
+.plan-title {
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.plan-price {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #333333;
+  margin-bottom: 20px;
+}
+
+.plan-features {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 20px 0;
+}
+
+.plan-features li {
+  margin-bottom: 10px;
+  font-size: 1rem;
+}
+
+.plan-button {
+  padding: 10px 20px;
+  background-color: #ff8c00;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.plan-button:hover {
+  background-color: #e67e00;
+}
+
+@media (min-width: 768px) {
+  .pricing-container {
+    flex-direction: row;
+    gap: 30px;
+  }
+}
+
+
+
+
+
+
+
+
+
+
+/*body {
+font-family: "Sono", sans-serif;
+}
+
+/* Hint: What can you do with a media query and flexbox? 
+@media (max-width: 1250px) {
+} */
